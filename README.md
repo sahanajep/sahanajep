@@ -11,9 +11,11 @@ and entrepreneurship.
 - Database Management
 
 ## Projects
-- StudyMate AI – An AI-powered study assistant.
-- Personal Finance Manager – A personal finance tracking
-  and visualization application.
+
+- [StudyMate AI](https://github.com/sahanajep/studymate-ai)
+  – An AI-powered study assistant.
+- [Personal Finance Manager](https://github.com/sahanajep/Personal-Finance-Manager)
+  – A personal finance tracking and visualization application.
 
 ## Currently Working On
 - Developing a project using Microsoft Azure.
